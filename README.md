@@ -1,5 +1,6 @@
-
 # High-level summary of Global speaking engagements
+
+The latest globally: https://sayantikabanik.com/#map
 
 <div align="center">
 <img width="1992" height="1138" alt="Screenshot 2026-12-27 at 4 49 00 PM" src="https://github.com/user-attachments/assets/855aef15-9b32-4e06-8e5a-ff6ee65345dc" />
