@@ -1,7 +1,8 @@
+
 # High-level summary of Global speaking engagements
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/17350312/181747053-2f424f81-e822-4779-a68d-4d9deef9d139.jpeg" width="60%" height="40%" alt="sayantika banik delivering her talk at stackconf 2022">
+<img width="1992" height="1138" alt="Screenshot 2026-12-27 at 4 49 00 PM" src="https://github.com/user-attachments/assets/855aef15-9b32-4e06-8e5a-ff6ee65345dc" />
 </div>
 </br>
 
