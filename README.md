@@ -7,7 +7,7 @@ The latest globally: https://sayantikabanik.com/#map
 </div>
 </br>
 
-- Instructor & Curriculum Builder: [DataJourneyHQ Academy, Nov-Dec 2026](https://academy.datajourneyhq.com/), Practical Agentic Security with OSS
+- Instructor & Curriculum Builder: [DataJourneyHQ Academy](https://academy.datajourneyhq.com/), Practical Agentic Security with OSS
 - Host & Facilitator: Stripe Open Source Community Nov 2026, [Discussion: How PSF Supports the Open Source Ecosystem](https://datajourneyhq.com/blog/how-psf-supports-the-open-source-ecosystem/) 
 - Speaker: [All Things Open 2026](https://www.youtube.com/watch?v=zsVRVLqXM6A) Raleigh, USA
 - Speaker & Workshop host: AI for SME(s) in hospitality, [Event Recap](https://datajourneyhq.com/blog/when-ai-speaks-the-language-of-work/)
